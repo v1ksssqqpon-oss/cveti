@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Floréva — Свежие цветы с доставкой в день заказа</title>
+  <meta name="description" content="Floréva — премиальный цветочный салон. Свежие авторские букеты ручной работы с бесплатной доставкой в день заказа. Сезонные композиции, акции и скидки." />
+  <meta name="keywords" content="цветы, букеты, доставка цветов, цветочный магазин, премиум букеты, свежие цветы, заказать букет" />
+  <meta name="author" content="Floréva" />
+
+  <!-- Open Graph / SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Floréva — Свежие цветы с доставкой в день заказа" />
+  <meta property="og:description" content="Премиальные авторские букеты ручной работы с доставкой в день заказа." />
+  <meta property="og:locale" content="ru_RU" />
+  <link rel="canonical" href="https://floreva.example/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+
+  <!-- Schema.org structured data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Florist",
+    "name": "Floréva",
+    "description": "Премиальный цветочный салон с доставкой в день заказа",
+    "image": "https://floreva.example/og.jpg",
+    "telephone": "+7 (900) 123-45-67",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Цветочная, 12",
+      "addressLocality": "Москва",
+      "addressCountry": "RU"
+    },
+    "openingHours": "Mo-Su 08:00-23:00"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Animated floral background petals -->
+  <div class="petals" aria-hidden="true"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo">
+        <span class="logo__mark">❀</span>
+        <span class="logo__text">Floréva</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#catalog" class="nav__link">Каталог</a>
+        <a href="#popular" class="nav__link">Композиции</a>
+        <a href="#seasonal" class="nav__link">Сезон</a>
+        <a href="#sale" class="nav__link">Акции</a>
+        <a href="#reviews" class="nav__link">Отзывы</a>
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Корзина">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__glow"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="hero__badge reveal">✦ Премиальный цветочный салон</span>
+        <h1 class="hero__title reveal">Свежие цветы<br>с доставкой<br><em>в день заказа</em></h1>
+        <p class="hero__subtitle reveal">Авторские букеты ручной работы из самых нежных и свежих цветов. Бесплатная доставка по городу, открытка и упаковка премиум-класса в подарок.</p>
+        <div class="hero__actions reveal">
+          <a href="#catalog" class="btn btn--primary">Заказать букет</a>
+          <a href="#popular" class="btn btn--ghost">Смотреть композиции</a>
+        </div>
+        <div class="hero__stats reveal">
+          <div class="hero__stat"><strong>12 000+</strong><span>счастливых клиентов</span></div>
+          <div class="hero__stat"><strong>2&nbsp;часа</strong><span>средняя доставка</span></div>
+          <div class="hero__stat"><strong>4.9 ★</strong><span>рейтинг салона</span></div>
+        </div>
+      </div>
+
+      <div class="hero__visual reveal">
+        <div class="hero__card glass">
+          <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=900&q=80" alt="Роскошный авторский букет Floréva" loading="eager" />
+          <div class="hero__card-tag glass">
+            <span class="hero__card-name">Букет «Аврора»</span>
+            <span class="hero__card-price">6 900 ₽</span>
+          </div>
+        </div>
+        <div class="hero__float hero__float--1 glass">🌷 Свежесть гарантирована</div>
+        <div class="hero__float hero__float--2 glass">🚚 Доставка за 2 часа</div>
+      </div>
+    </div>
+    <a href="#features" class="hero__scroll" aria-label="Прокрутить вниз"><span></span></a>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features" id="features">
+    <div class="container features__grid">
+      <article class="feature glass reveal">
+        <div class="feature__icon">🌿</div>
+        <h3>Только свежие цветы</h3>
+        <p>Ежедневные поставки с лучших плантаций мира. Гарантия свежести до 7 дней.</p>
+      </article>
+      <article class="feature glass reveal">
+        <div class="feature__icon">🎀</div>
+        <h3>Ручная работа</h3>
+        <p>Каждый букет собирают флористы с опытом более 10 лет.</p>
+      </article>
+      <article class="feature glass reveal">
+        <div class="feature__icon">⚡</div>
+        <h3>Доставка в день заказа</h3>
+        <p>Привезём букет за 2 часа в любую точку города, бережно и вовремя.</p>
+      </article>
+      <article class="feature glass reveal">
+        <div class="feature__icon">💌</div>
+        <h3>Подарок к заказу</h3>
+        <p>Открытка с пожеланием и премиальная упаковка — бесплатно.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== CATALOG ===== -->
+  <section class="section" id="catalog">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__eyebrow">Каталог букетов</span>
+        <h2 class="section__title">Выберите своё настроение</h2>
+        <p class="section__lead">Нежные, яркие и торжественные композиции для любого повода.</p>
+      </div>
+
+      <div class="filters reveal" id="filters">
+        <button class="filter is-active" data-filter="all">Все</button>
+        <button class="filter" data-filter="roses">Розы</button>
+        <button class="filter" data-filter="peony">Пионы</button>
+        <button class="filter" data-filter="mono">Моно</button>
+        <button class="filter" data-filter="box">В коробке</button>
+      </div>
+
+      <div class="cards" id="cards"><!-- cards injected by JS --></div>
+    </div>
+  </section>
+
+  <!-- ===== POPULAR ===== -->
+  <section class="section section--tint" id="popular">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__eyebrow">Хиты продаж</span>
+        <h2 class="section__title">Популярные композиции</h2>
+        <p class="section__lead">Букеты, которые выбирают чаще всего.</p>
+      </div>
+      <div class="popular" id="popular-grid"><!-- injected --></div>
+    </div>
+  </section>
+
+  <!-- ===== SEASONAL ===== -->
+  <section class="section seasonal" id="seasonal">
+    <div class="container seasonal__inner">
+      <div class="seasonal__media reveal">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=80" alt="Сезонные весенние цветы" loading="lazy" />
+      </div>
+      <div class="seasonal__content reveal">
+        <span class="section__eyebrow">Сезонные предложения</span>
+        <h2 class="section__title">Цветы сезона<br>весна 2026</h2>
+        <p class="section__lead">Тюльпаны, пионы, ранункулюсы и сирень — самые нежные цветы этой весны в лимитированных авторских композициях.</p>
+        <ul class="seasonal__list">
+          <li>✦ Свежий сбор каждое утро</li>
+          <li>✦ Эксклюзивные сорта пионов</li>
+          <li>✦ Ароматные весенние миксы</li>
+        </ul>
+        <a href="#catalog" class="btn btn--primary">Смотреть коллекцию</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SALE ===== -->
+  <section class="section section--tint" id="sale">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__eyebrow">Акции и скидки</span>
+        <h2 class="section__title">Выгодные предложения</h2>
+      </div>
+      <div class="sale-grid">
+        <article class="sale-card sale-card--big glass reveal">
+          <div class="sale-card__badge">−30%</div>
+          <h3>Букет недели «Романтика»</h3>
+          <p>Нежная композиция из пионовидных роз и эвкалипта по специальной цене.</p>
+          <div class="sale-card__price"><span class="old">8 500 ₽</span><span class="new">5 950 ₽</span></div>
+          <a href="#catalog" class="btn btn--primary btn--sm">Заказать</a>
+        </article>
+        <article class="sale-card glass reveal">
+          <div class="sale-card__badge">−15%</div>
+          <h3>Первый заказ</h3>
+          <p>Скидка по промокоду <b>FLOREVA15</b> на любой букет из каталога.</p>
+          <a href="#catalog" class="btn btn--ghost btn--sm">Применить</a>
+        </article>
+        <article class="sale-card glass reveal">
+          <div class="sale-card__badge">🎁</div>
+          <h3>Букет в подарок</h3>
+          <p>При заказе от 10 000 ₽ — мини-букет комплиментом.</p>
+          <a href="#catalog" class="btn btn--ghost btn--sm">Подробнее</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__eyebrow">Отзывы клиентов</span>
+        <h2 class="section__title">Нам доверяют важные моменты</h2>
+      </div>
+      <div class="reviews" id="reviews-grid"><!-- injected --></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section section--tint about" id="about">
+    <div class="container about__inner">
+      <div class="about__content reveal">
+        <span class="section__eyebrow">О магазине</span>
+        <h2 class="section__title">Floréva — искусство дарить эмоции</h2>
+        <p class="section__lead">С 2014 года мы создаём букеты, которые говорят за вас. Наша команда флористов вкладывает душу в каждую композицию, подбирая цветы по оттенку, форме и настроению.</p>
+        <p class="section__lead">Мы работаем только с проверенными поставщиками и гарантируем свежесть каждого цветка. Тысячи людей доверяют нам свои самые тёплые моменты — и мы дорожим этим доверием.</p>
+        <div class="about__metrics">
+          <div><strong>10+</strong><span>лет на рынке</span></div>
+          <div><strong>500+</strong><span>букетов в неделю</span></div>
+          <div><strong>98%</strong><span>довольных клиентов</span></div>
+        </div>
+      </div>
+      <div class="about__media reveal">
+        <img src="https://images.unsplash.com/photo-1487070183336-b863922373d4?auto=format&fit=crop&w=900&q=80" alt="Флорист Floréva за работой" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTS ===== -->
+  <section class="section contacts" id="contacts">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__eyebrow">Контакты</span>
+        <h2 class="section__title">Мы всегда на связи</h2>
+      </div>
+      <div class="contacts__grid">
+        <div class="contacts__info glass reveal">
+          <div class="contacts__row"><span class="contacts__ico">📍</span><div><b>Адрес салона</b><p>Москва, ул. Цветочная, 12</p></div></div>
+          <div class="contacts__row"><span class="contacts__ico">🕘</span><div><b>Часы работы</b><p>Ежедневно с 8:00 до 23:00</p></div></div>
+          <div class="contacts__row"><span class="contacts__ico">📞</span><div><b>Телефон</b><p><a href="tel:+79001234567">+7 (900) 123-45-67</a></p></div></div>
+          <div class="contacts__row"><span class="contacts__ico">✉️</span><div><b>Почта</b><p><a href="mailto:hello@floreva.ru">hello@floreva.ru</a></p></div></div>
+          <div class="contacts__messengers">
+            <a href="https://wa.me/79001234567" target="_blank" rel="noopener" class="msg msg--wa">WhatsApp</a>
+            <a href="https://t.me/floreva" target="_blank" rel="noopener" class="msg msg--tg">Telegram</a>
+          </div>
+        </div>
+        <div class="contacts__map reveal glass">
+          <iframe
+            title="Карта салона Floréva"
+            src="https://maps.google.com/maps?q=Moscow&t=&z=12&ie=UTF8&iwloc=&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="logo logo--light"><span class="logo__mark">❀</span><span class="logo__text">Floréva</span></a>
+        <p>Премиальный цветочный салон. Свежие букеты с доставкой в день заказа.</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#seasonal">Сезон</a>
+        <a href="#sale">Акции</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="footer__social">
+        <a href="https://wa.me/79001234567" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://t.me/floreva" target="_blank" rel="noopener">Telegram</a>
+        <a href="#" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="footer__bottom container">© 2026 Floréva. Все права защищены.</div>
+  </footer>
+
+  <!-- Floating order buttons -->
+  <div class="fab">
+    <a href="https://wa.me/79001234567" target="_blank" rel="noopener" class="fab__btn fab__btn--wa" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.728-.978zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    </a>
+    <a href="https://t.me/floreva" target="_blank" rel="noopener" class="fab__btn fab__btn--tg" aria-label="Telegram">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.061 3.345-.479.329-.913.489-1.302.481-.428-.009-1.252-.242-1.865-.44-.752-.244-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+    </a>
+  </div>
+
+  <!-- ===== CART DRAWER ===== -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Корзина">
+    <div class="drawer__head">
+      <h3>Ваша корзина</h3>
+      <button class="drawer__close" id="drawerClose" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="drawer__body" id="drawerBody"></div>
+    <div class="drawer__foot">
+      <div class="drawer__total"><span>Итого:</span><strong id="drawerTotal">0 ₽</strong></div>
+      <a href="https://wa.me/79001234567" target="_blank" rel="noopener" class="btn btn--primary btn--block" id="checkoutBtn">Оформить заказ</a>
+      <p class="drawer__note">Доставка в день заказа · Оплата при получении</p>
+    </div>
+  </aside>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
